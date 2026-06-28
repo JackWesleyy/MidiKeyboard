@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MidiKeyboard.Client/MidiKeyboard.Client.csproj" />
+  <Project Path="MidiKeyboard.Server/MidiKeyboard.Server.csproj" Id="ad7951a4-124e-4cd2-b131-2723aef1f555" />
+</Solution>

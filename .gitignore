@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Build
+**/bin/
+**/obj/
+**/dist/
+**/packages/
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
